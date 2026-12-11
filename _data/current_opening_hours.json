@@ -1,6 +1,6 @@
 {
   "currentOpeningHours": {
-    "openNow": true,
+    "openNow": false,
     "periods": [
       {
         "open": {
@@ -76,7 +76,7 @@
           "date": {
             "year": 2026,
             "month": 12,
-            "day": 10
+            "day": 17
           }
         },
         "close": {
@@ -86,7 +86,7 @@
           "date": {
             "year": 2026,
             "month": 12,
-            "day": 10
+            "day": 17
           }
         }
       },
@@ -144,6 +144,6 @@
       "Saturday: 9:00 AM – 3:00 PM",
       "Sunday: Closed"
     ],
-    "nextCloseTime": "2026-12-10T16:00:00Z"
+    "nextOpenTime": "2026-12-12T09:00:00Z"
   }
 }
